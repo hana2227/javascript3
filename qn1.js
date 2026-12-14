@@ -2,10 +2,10 @@
 let age = 10;
 let ticketPrice = 1000;
 let seatsAvailable = 5;
-let travelDate = new Date("2027-01-15");
-let today = new Date();
+let travelDate = true;
 
-if (!isNaN(travelDate) && travelDate >= today) {
+
+if (travelDate==true) {
   if (seatsAvailable > 0) {
     if (age < 0) {
       console.log("Booking failed: Invalid age");
